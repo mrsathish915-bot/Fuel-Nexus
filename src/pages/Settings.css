@@ -1,0 +1,258 @@
+
+.settings-page {
+  min-height: 100vh;
+  padding: 35px;
+  background: #f4f6fc;
+  color: #1d2745;
+  font-family: Arial, sans-serif;
+}
+
+.settings-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.settings-tag {
+  color: #7055dc;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.settings-header h1 {
+  font-size: 31px;
+  margin: 10px 0;
+}
+
+.settings-header p {
+  color: #8991a7;
+  font-size: 14px;
+}
+
+.settings-header-icon {
+  width: 60px;
+  height: 60px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #6655df, #a35be8);
+  color: white;
+  border-radius: 18px;
+  font-size: 27px;
+  box-shadow: 0 10px 25px #7655df40;
+}
+
+.settings-card {
+  background: white;
+  padding: 27px;
+  border: 1px solid #e9ebf4;
+  border-radius: 18px;
+  margin-bottom: 22px;
+  box-shadow: 0 7px 25px #17204408;
+}
+
+.settings-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.settings-section-icon {
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  background: #f0edff;
+  border-radius: 13px;
+  font-size: 21px;
+}
+
+.settings-section-heading h2 {
+  font-size: 17px;
+  margin-bottom: 6px;
+}
+
+.settings-section-heading p {
+  color: #9299ad;
+  font-size: 12px;
+}
+
+.settings-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.settings-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.settings-field.full-width {
+  grid-column: 1 / -1;
+}
+
+.settings-field label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #4b5570;
+}
+
+.settings-field input,
+.settings-field textarea,
+.settings-field select {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #e3e6f0;
+  border-radius: 10px;
+  background: #fbfcff;
+  outline: none;
+  color: #303b5a;
+  font-size: 13px;
+  font-family: inherit;
+  transition: 0.2s;
+}
+
+.settings-field input:focus,
+.settings-field textarea:focus,
+.settings-field select:focus {
+  border-color: #7864e7;
+  box-shadow: 0 0 0 3px #7864e71a;
+}
+
+.settings-field input:disabled {
+  background: #f0f1f6;
+  color: #858da3;
+  cursor: not-allowed;
+}
+
+.settings-field textarea {
+  resize: vertical;
+}
+
+.settings-field small {
+  color: #9ba2b5;
+  font-size: 11px;
+}
+
+.settings-save {
+  border: none;
+  background: linear-gradient(120deg, #5548db, #9253e8);
+  color: white;
+  padding: 15px 25px;
+  border-radius: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 20px #6555dc35;
+  transition: 0.2s;
+}
+
+.settings-save:hover {
+  transform: translateY(-2px);
+}
+
+.settings-save:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.security-action {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 19px 0;
+  border-bottom: 1px solid #eff0f5;
+}
+
+.security-action:last-child {
+  border-bottom: none;
+}
+
+.security-action strong {
+  font-size: 14px;
+}
+
+.security-action p {
+  margin-top: 7px;
+  color: #9299ad;
+  font-size: 12px;
+}
+
+.password-update,
+.logout-button {
+  border: none;
+  padding: 11px 17px;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.password-update {
+  color: #6554d8;
+  background: #f0edff;
+}
+
+.logout-button {
+  color: #dc5265;
+  background: #fff0f1;
+}
+
+.password-update:hover,
+.logout-button:hover {
+  filter: brightness(0.96);
+}
+
+.settings-message {
+  padding: 15px 18px;
+  background: #e9f8f1;
+  color: #13845e;
+  border-radius: 10px;
+  font-size: 13px;
+  margin-bottom: 20px;
+  overflow-wrap: anywhere;
+}
+
+.settings-footer {
+  text-align: center;
+  padding: 20px;
+  color: #9ba2b5;
+  font-size: 12px;
+}
+
+.settings-loading {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  color: #6554d8;
+  font-weight: bold;
+}
+
+@media (max-width: 700px) {
+  .settings-page {
+    padding: 20px 14px;
+  }
+
+  .settings-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .settings-field.full-width {
+    grid-column: auto;
+  }
+
+  .settings-card {
+    padding: 20px;
+  }
+
+  .security-action {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
